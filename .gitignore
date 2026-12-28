@@ -1,0 +1,15 @@
+.dart_tool/
+build/
+*.log
+.idea/
+*.iml
+.DS_Store
+
+# Data of a running server: accounts, plans, photos, backups.
+/server/data*/
+
+# Private keys and certificates.
+*.pem
+*.key
+*.jks
+key.properties
